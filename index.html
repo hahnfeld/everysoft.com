@@ -167,6 +167,8 @@ section{padding-block:var(--section);border-top:1px solid var(--rule)}
 .card .go{font:500 .85rem/1 var(--sans);display:inline-flex;gap:.4rem}
 .card .go span{transition:transform .15s}.card:hover .go span{transform:translateX(4px)}
 .gh-more{margin-top:1.8rem}
+.card.static:hover{transform:none;border-color:var(--rule)}
+.card.static .go{color:var(--muted)}
 
 
 /* footer */
@@ -296,16 +298,21 @@ footer{border-top:1px solid var(--rule);padding-block:var(--section) 3rem}
       <div class="band-text reveal">
         <p class="label">04 · Now building</p>
         <h2 id="swarmeq-h">swarmeq</h2>
-        <p class="thesis">A dashboard that shows how each AI agent on a team is doing.</p>
-        <p>When a team of AI agents works together, it's hard to tell which one is stuck. swarmeq has each agent report how it's doing every 90 seconds, and a live dashboard shows each agent and the whole team at a glance. It only reports; it doesn't change what the agents do.</p>
-        <p>It's open source under the MIT license, and it's the foundation of the startup I'm building.</p>
+        <p class="thesis">Good teams write good code. I've come to see that the same is true for teams of AI agents.</p>
+        <p>Leading teams with top engagement scores taught me that engaged teams ship better software. swarmeq applies that lesson to agentic engineering. It asks each AI agent how it's doing, using tools built for human teams, and shows the answers live for each agent and for the whole team.</p>
+        <ul class="feats">
+          <li><b>Feelings check-ins</b><span>About every 90 seconds, each agent rates its feelings on an adapted Willcox feelings wheel.</span></li>
+          <li><b>Engagement surveys</b><span>Agents answer five engagement questions drawn from the U.S. Federal Employee Viewpoint Survey.</span></li>
+          <li><b>Archetype studies</b><span>I study and evaluate agents modeled on DISC and other personality profiles.</span></li>
+        </ul>
+        <p style="margin-top:1.4rem">The dashboard is open source under the MIT license. It's the foundation of the startup I'm building.</p>
         <div class="ctas">
           <a class="btn primary" href="https://github.com/hahnfeld/swarmeq" rel="noopener">View swarmeq on GitHub <span class="arr" aria-hidden="true">→</span></a>
           <span class="soon">swarmeq.com · coming soon</span>
         </div>
       </div>
       <svg class="wheel reveal" viewBox="-110 -110 220 220" role="img" aria-labelledby="wheel-t">
-        <title id="wheel-t">Abstract feelings wheel: three rings of eight segments, a few highlighted, representing an agent team's reported states</title>
+        <title id="wheel-t">Abstract feelings wheel: three rings of eight segments, a few highlighted, representing how an agent team reports it feels</title>
         <g fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1">
           <circle r="100"/><circle r="70"/><circle r="40"/>
           <path d="M0-100V100M-100 0H100M-70.7-70.7L70.7 70.7M-70.7 70.7L70.7-70.7"/>
@@ -365,7 +372,7 @@ footer{border-top:1px solid var(--rule);padding-block:var(--section) 3rem}
 
 <div class="wrap">
 <section aria-labelledby="proj-h" style="border-top:0">
-  <div class="sec-head reveal"><p class="label">06 · More projects</p><h2 id="proj-h">Open-source projects</h2></div>
+  <div class="sec-head reveal"><p class="label">06 · More work</p><h2 id="proj-h">Side projects</h2></div>
   <div class="projects">
     <a class="card reveal" href="https://github.com/hahnfeld/paprelay" rel="noopener">
       <span class="repo">hahnfeld/paprelay</span><h3>PAPRelay</h3>
@@ -387,11 +394,11 @@ footer{border-top:1px solid var(--rule);padding-block:var(--section) 3rem}
       <p>Connects AI agents running on a local machine to the outside world with no inbound ports, keeping traffic on Microsoft's network.</p>
       <span class="tags">Azure · OpenACP</span><span class="go">View on GitHub <span aria-hidden="true">→</span></span>
     </a>
-    <a class="card reveal" href="https://github.com/hahnfeld/devtunnel-provider" rel="noopener">
-      <span class="repo">hahnfeld/devtunnel-provider</span><h3>Dev Tunnels provider</h3>
-      <p>Another way to reach local AI agents securely, built on Microsoft Dev Tunnels.</p>
-      <span class="tags">Azure · OpenACP</span><span class="go">View on GitHub <span aria-hidden="true">→</span></span>
-    </a>
+    <div class="card static reveal">
+      <span class="repo">hahnfeld/agent-office</span><h3>Agent Office</h3>
+      <p>Shows Claude Code Agent Teams working together as characters in a live 3D office. You can call any agent for a one-on-one voice meeting, and it remembers what you discussed.</p>
+      <span class="tags">React · Three.js · Claude Code</span><span class="go">Private repo · Demo on request</span>
+    </div>
     <a class="card reveal" href="https://github.com/hahnfeld" rel="noopener">
       <span class="repo">github.com/hahnfeld</span><h3>Everything else</h3>
       <p>Older Android apps and open-source experiments going back to the code.google.com days.</p>
